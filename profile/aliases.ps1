@@ -149,6 +149,7 @@ Set-Alias -Name time -Value Measure-Command
 
 # Print Git status
 ${function:gs} = { Get-GitStatus }
+# Set-Alias -Name gs -Value Get-GitStatus
 
 # Git clone and cd
 Set-Alias -Name gcd -Value Invoke-GitClone
