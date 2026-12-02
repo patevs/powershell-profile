@@ -306,7 +306,10 @@ function clo {
 function sll {
   # Write-Output "`n Local Scoop Installations:`n"
   Write-BoldGreen "Local Scoop Installations"
-  scoop list
+  # To prevent column truncation in `scoop list`,
+  # pipe the output to `Format-Table -AutoSize`.
+  scoop list | Format-Table -AutoSize # -Wrap
 }
+# Set-Alias -Name sll -Value Get-ScoopList
 
 # ----------------------------------------------- # EOF # ----------------------------------------------- #
