@@ -3,29 +3,31 @@
 
 # Write-Host "exports.ps1"
 
-# Pager
+# Use `less` as default pager
+#
+# Command-Line Options:
+# -R: Interpret and display ANSI color escape codes.
+# -F: Exit immediately if the entire file fits on the first screen.
+# -S: Chop (truncate) long lines instead of wrapping them.
+# -X: Do not clear the screen when quitting less.
 Set-Environment "PAGER" "less -RFSX"
 
-Set-Environment "BAT_PAGER" "less -RFSX"
+# Configure `bat`
+# https://github.com/sharkdp/bat
+# Set-Environment "BAT_PAGER" "less -RFSX"
 # https://github.com/sharkdp/bat/issues/860#issuecomment-624088510
-Set-Environment "BAT_STYLE" "numbers,plain"
+# Set-Environment "BAT_STYLE" "numbers,plain"
 # Set-Environment "BAT_THEME" "Dracula"
 
 # Android SDK and NDK
 # TODO: Use HOME environment variable instead of absolute path
-Set-Environment "ANDROID_HOME" "C:\Users\Pat\AppData\Local\Android\Sdk"
-Set-Environment "ANDROID_SDK" "C:\Users\Pat\AppData\Local\Android\Sdk"
-Set-Environment "ANDROID_SDK_ROOT" "C:\Users\Pat\AppData\Local\Android\Sdk"
-# Set-Environment "ANDROID_NDK" "C:\Users\Pat\AppData\Local\Android\Sdk\ndk\21.3.6528147"
-# Set-Environment "ANDROID_NDK" "C:\Users\Pat\AppData\Local\Android\Sdk\ndk\22.0.7026061"
-# Set-Environment "ANDROID_NDK" "C:\Users\Pat\AppData\Local\Android\Sdk\ndk\22.1.7171670"
-# Set-Environment "ANDROID_NDK" "C:\Users\Pat\AppData\Local\Android\Sdk\ndk\23.0.7123448"
-# Set-Environment "ANDROID_NDK" "C:\Users\Pat\AppData\Local\Android\Sdk\ndk\23.0.7599858"
-# Set-Environment "ANDROID_NDK" "C:\Users\Pat\AppData\Local\Android\Sdk\ndk\23.1.7779620"
-Set-Environment "ANDROID_NDK" "C:\Users\Pat\AppData\Local\Android\Sdk\ndk\24.0.8215888"
+# Set-Environment "ANDROID_HOME" "C:\Users\Pat\AppData\Local\Android\Sdk"
+# Set-Environment "ANDROID_SDK" "C:\Users\Pat\AppData\Local\Android\Sdk"
+# Set-Environment "ANDROID_SDK_ROOT" "C:\Users\Pat\AppData\Local\Android\Sdk"
+# Set-Environment "ANDROID_NDK" "C:\Users\Pat\AppData\Local\Android\Sdk\ndk\24.0.8215888"
 
 # VSCode
-Set-Environment "CODE_HOME" "C:\Program Files\Microsoft VS Code"
+# Set-Environment "CODE_HOME" "C:\Program Files\Microsoft VS Code"
 
 # Git
 Set-Environment "GIT_HOME" "C:\Program Files\Git"
