@@ -30,6 +30,16 @@ if (Get-Module -ListAvailable Terminal-Icons -ErrorAction SilentlyContinue) {
 
 # -----------------------------------------------------------------------------
 
+# Configure `fnm` (Fast Node Manager)
+# https://github.com/Schniz/fnm
+
+# Shell integration for `fnm`
+# fnm env --use-on-cd --shell powershell | Out-String | Invoke-Expression
+# Enable tab completion for `fnm`
+# fnm completions --shell powershell | Out-String | Invoke-Expression
+
+# -----------------------------------------------------------------------------
+
 # Enable tab completion for `gh`
 # Invoke-Expression -Command $(gh completion -s powershell | Out-String)
 
@@ -66,6 +76,13 @@ $MaximumHistoryCount = 10000;
 
 # Show selection menu for tab
 Set-PSReadlineKeyHandler -Chord Tab -Function MenuComplete
+# Pull predictive suggestions from both command
+# history and any installed prediction plugins
+# Set-PSReadLineOption -PredictionSource HistoryAndPlugin
+# Switch predictive suggestions from the
+# default inline style to a scrollable list
+# Set-PSReadLineOption -PredictionViewStyle ListView
+
 # Dracula readline configuration.
 # Requires version 2.0, if you have 1.2 convert to `Set-PSReadlineOption -TokenType`
 Set-PSReadlineOption -Color @{
