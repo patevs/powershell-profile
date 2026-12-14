@@ -312,4 +312,16 @@ function sll {
 }
 # Set-Alias -Name sll -Value Get-ScoopList
 
+# -------------- #
+# Yarn Functions | --------------------------------------------------------------------------------- #
+# -------------- #
+
+# Run `yarn install` and `yarn outdated` commands
+# function Invoke-YarnInstallOutdated {
+#   yarn install
+#   yarn outdated
+# }
+# ${function:yyo} = { yarn && yarn outdated }
+# Set-Alias -Name yyo -Value Invoke-YarnInstallOutdated
+
 # ----------------------------------------------- # EOF # ----------------------------------------------- #
