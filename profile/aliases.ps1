@@ -119,7 +119,9 @@ if (which thefuck){
 Set-Alias -Name bash -Value "C:\Program Files\Git\bin\bash.exe"
 
 # Directory Listing: Use `lsd.exe` if available
+# if (Get-Command lsd.exe -ErrorAction SilentlyContinue | Test-Path) {
 if ([String] $(which lsd).length -gt 0) {
+  # rm alias:ls -ErrorAction SilentlyContinue
   # List directory contents in short format
   ${function:l} = { Write-Host ""; lsd --color always --icon always @args }
   # List directory contents
@@ -185,6 +187,7 @@ ${function:ss} = { scoop search @args }
 # Yarn Aliases
 # ============
 
+# Set-Alias -Name yyo -Value Invoke-YarnInstallOutdated
 ${function:yyo} = { yarn && yarn outdated }
 
 # --------------------------------------------------------------------------------------------- #
