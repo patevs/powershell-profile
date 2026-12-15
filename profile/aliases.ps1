@@ -187,4 +187,15 @@ ${function:ss} = { scoop search @args }
 
 ${function:yyo} = { yarn && yarn outdated }
 
+# --------------------------------------------------------------------------------------------- #
+
+# Text Editor Aliases
+# ===================
+
+# Open Notepad++
+# function Invoke-NotepadPlusPlus($file) {
+#   notepad++.exe $file
+# }
+Set-Alias -Name npp -Value notepad++.exe
+
 # EOF #
