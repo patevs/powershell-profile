@@ -118,6 +118,15 @@ function Reset-Console {
   Clear-Host
 }
 
+# Test if a given command is available
+# function Test-CommandAvailable {
+#   param (
+#       [Parameter(Mandatory = $True, Position = 0)]
+#       [String] $Command
+#   )
+#   return [Boolean](Get-Command $Command -ErrorAction SilentlyContinue)
+# }
+
 # ------------------------ #
 # System Utility Functions | ---------------------------------------------------------------------------- #
 # ------------------------ #
